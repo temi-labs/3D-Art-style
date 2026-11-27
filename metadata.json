@@ -1,0 +1,6 @@
+{
+  "name": "TOONHUB",
+  "description": "Full-viewport interactive 3D character-figurine hero carousel showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
